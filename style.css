@@ -31,13 +31,13 @@ body{
 }
 .about-p{ 
     margin-top: 50px;
-    font-style: ;
+    font-style:italic ;
 }
 section{
     margin-left: 100px;
     background-color: paleturquoise;
     box-shadow: 5px 5px 5px black;
-    width: 60%;
+    width: 20%;
     border-radius: 15px 0px 15px 0px;
     padding: 20px;
     margin-right: 60%;
@@ -54,10 +54,34 @@ footer{
     border-left: 20px lavender;
 }
 #Hobbies {
-    padding:7%;
+    padding:1%;
 }
 #skills{
-    padding:7%;
+    padding:1%;
+    margin-left: 200px;
 }
-#Hobbies, #skills, #experience{}
+#Hobbies, #skills, #experience{
+    width:65%
+}
+#about, #Skills {
+    margin-left: auto;
+}
+#experience, #hobbies{
+    margin-right: auto;
+}
+.email.jpg {
+    height: 5%;
+    width: 3%;
+    border-radius: 80%;
+}
 
+whatsapp{
+    height: 5%;
+    width: 3%;
+    border-radius: 80%;
+}
+instagram{
+    height: 5%;
+    width: 3%;
+    border-radius: 80%;
+}
